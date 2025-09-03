@@ -2,7 +2,7 @@
 //  ContentView.swift
 //  ThreadsClone
 //
-//  Created by Ihan Jo on 9/2/25.
+//  Created by Ihan Jo on 9/3/25.
 //
 
 import SwiftUI
@@ -12,13 +12,15 @@ struct ContentView: View {
         VStack {
             Image(systemName: "globe")
                 .imageScale(.large)
-                .foregroundStyle(.tint)
+                .foregroundColor(.accentColor)
             Text("Hello, world!")
         }
         .padding()
     }
 }
 
-#Preview {
-    ContentView()
+struct ContentView_Previews: PreviewProvider {
+    static var previews: some View {
+        ContentView()
+    }
 }
