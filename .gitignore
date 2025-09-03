@@ -1,0 +1,10 @@
+
+# Xcode
+.DS_Store
+/build
+/DerivedData
+*.xcodeproj/project.xcworkspace/
+*.xcodeproj/xcuserdata/
+
+# Sensitive files
+ThreadsClone/GoogleService-Info.plist
